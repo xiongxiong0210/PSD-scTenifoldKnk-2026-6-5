@@ -1,0 +1,22 @@
+========================================
+Mechanism-informed Drug Prioritisation
+Paper 5: PSD Swallowing Recovery
+========================================
+
+Recovery Network genes: 11
+Drug database: 26 compounds
+
+Tier 1: Pro-Neuroplasticity (n = 7 )
+Tier 2: Network-Targeted (n = 5 )
+Tier 3: Neuroprotection (n = 5 )
+Tier 4: Rehabilitation (n = 4 )
+
+Top 5 Drug Candidates:
+  1. Baclofen (GABA_B_agonist) - Rehabilitation_Spasticity
+  2. Cerebrolysin (Neurotrophic_peptide_mixture) - Neuroplasticity_Direct
+  3. Citicoline (Membrane_stabilization_ACH_precursor) - Neuroplasticity_Membrane
+  4. Fluoxetine (SSRI_neuroplasticity) - Neuroplasticity_SSRI
+  5. Escitalopram (SSRI_neuroplasticity) - Neuroplasticity_SSRI
+
+Note: This is mechanism-informed, NOT real CMap connectivity.
+Submit gene signatures to https://clue.io/ for validated scores.

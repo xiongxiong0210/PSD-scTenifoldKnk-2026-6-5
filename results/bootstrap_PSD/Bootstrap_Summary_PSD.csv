@@ -1,0 +1,12 @@
+"Metric","Value"
+"N_KO_genes",26
+"Mean_Jaccard",0.4937
+"Median_Jaccard",0.6429
+"Min_Jaccard",0.0789
+"Max_Jaccard",1
+"N_DR_genes_total",41
+"N_Bootstrap_iters",100
+"N_genes_90pct_stable",10
+"N_genes_80pct_stable",11
+"N_genes_50pct_stable",11
+"Recovery_Network_size",11

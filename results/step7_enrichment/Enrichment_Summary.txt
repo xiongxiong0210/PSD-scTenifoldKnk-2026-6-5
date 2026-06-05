@@ -1,0 +1,24 @@
+Paper 5 - Functional Enrichment Summary (PSD Recovery)
+Date: 2026-06-04 16:03:45.344913 
+Recovery Network genes: 11 
+
+Key neuroplasticity GO terms expected:
+  - axon guidance (GO:0007411)
+  - neuron projection development (GO:0031175)
+  - synaptic signaling (GO:0099536)
+  - regulation of synaptic plasticity (GO:0048167)
+  - dendrite development (GO:0016358)
+  - synapse organization (GO:0050808)
+  - neuron differentiation (GO:0030182)
+
+Functional categories:
+  Synaptic_Adhesion: 3 genes
+  Neuronal_Development: 3 genes
+  Synaptic_Plasticity: 3 genes
+  Synaptic_Vesicle_Release: 2 genes
+  Postsynaptic_Scaffold: 2 genes
+  lncRNA_Regulatory: 2 genes
+  Neurotransmitter_Release: 2 genes
+  NMDA_Receptor_Signaling: 1 genes
+  Neuronal_Splicing_Regulation: 1 genes
+  Presynaptic_Active_Zone: 1 genes

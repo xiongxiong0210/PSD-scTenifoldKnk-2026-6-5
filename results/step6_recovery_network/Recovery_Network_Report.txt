@@ -1,0 +1,19 @@
+========================================
+PSD Recovery Network Analysis Report
+Paper 5: Swallowing Recovery GRN
+========================================
+
+Date: 2026-06-04 21:15:06.936046
+KO genes: 26
+Total unique DR genes: 54
+Recovery Network (>=13 KOs): 11 genes (20.4%)
+Core Module (>=20 KOs): 3 genes
+Mean KO breadth: 8.5
+
+Recovery Network genes:
+Snhg11, Meg3, Nrg3, Syt1, Nrxn3, Grin2a, Csmd1, Dlgap2, Tenm2, Rbfox1, Erc2 
+
+Core Recovery Hub genes:
+  Snhg11 (26/26 KOs)
+  Meg3 (26/26 KOs)
+  Nrg3 (26/26 KOs)

@@ -1,0 +1,16 @@
+"Drug","Primary_Target","Mechanism","Recovery_Relevance","Clinical_Phase","PSD_Specific_Evidence","Network_Match","Matched_Genes","Tier","Priority_Score"
+"Baclofen","GABA_B_receptor","GABA_B_agonist","Rehabilitation_Spasticity","Approved_Spasticity","Standard_spasticity",1,"Rbfox1",4,-1
+"Cerebrolysin","Multiple_neurotrophic","Neurotrophic_peptide_mixture","Neuroplasticity_Direct","Approved_Stroke_Recovery","Clinical_case_series",0,"",1,-1
+"Citicoline","Phospholipid_membrane","Membrane_stabilization_ACH_precursor","Neuroplasticity_Membrane","Approved_Stroke_EU_Asia","RCT_dysphagia_meta",0,"",1,-1
+"Fluoxetine","SERT_5HTT","SSRI_neuroplasticity","Neuroplasticity_SSRI","Approved_FLAME_Trial","FLAME_RCT_subgroup_dysphagia",0,"",1,-1
+"Escitalopram","SERT_5HTT","SSRI_neuroplasticity","Neuroplasticity_SSRI","Approved","Limited_PSD_data",0,"",1,-1
+"Levodopa","Dopamine_receptors","Dopamine_precursor","Neuroplasticity_Dopamine","Phase_II_Stroke","Dopamine_dysphagia_physiology",0,"",1,-1
+"Amantadine","NMDA_receptor_Dopamine","Dopamine_agonist_NMDA_antagonist","Neuroplasticity_Dopamine","Approved_Parkinson","Case_reports",0,"",1,-1
+"Methylphenidate","DAT_NET","Dopamine_norepinephrine_reuptake_inhibitor","Neuroplasticity_Stimulant","Off_label_Stroke_Recovery","Limited_data",0,"",1,-1
+"Cerebroprotein_Hydrolysate","Multiple_neurotrophic","Neurotrophic_peptides","Neurotrophic_Support","Approved_China_Stroke","Clinical_China_PSD",0,"",2,-2
+"NGF","NTRK1_NGF_receptor","Neurotrophin_NGF_pathway","Neurotrophic_NGF","Phase_II_Neuropathy","Peripheral_neuropathy",0,"",2,-2
+"GDNF","RET_GDNF_receptor","Neurotrophin_GDNF_pathway","Neurotrophic_GDNF","Preclinical","Preclinical_Parkinson",0,"",2,-2
+"TAK-242","TLR4","TLR4_antagonist","Recovery_Network_TLR4","Phase_II","Recovery_Network_Predicted",0,"",2,-2
+"Baricitinib","JAK1_JAK2","JAK_inhibitor","Recovery_Network_JAK_STAT","Approved_RA","Recovery_Network_Predicted",0,"",2,-2
+"VX-765","CASP1","Caspase1_inhibitor","Recovery_Network_Inflammasome","Phase_II","Recovery_Network_Predicted",0,"",2,-2
+"MCC950","NLRP3","NLRP3_inflammasome_inhibitor","Recovery_Network_Inflammasome","Phase_II","Recovery_Network_Predicted",0,"",2,-2

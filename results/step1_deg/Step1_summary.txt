@@ -1,0 +1,11 @@
+Paper 5 Step 1 Summary - PSD Recovery Study
+Date: 2026-06-04 01:14:14.769037
+Method: MouseOnly_NoHumanSymbols
+GSE45006 (Mouse IS): 3654 DEGs (1626 up, 2028 down)
+GSE58294: 7409 DEGs (4571 up, 2838 down)
+homologene mapped:fallback (2401)
+Core PSD Recovery DEG: 2401
+  Upregulated: 1244
+  Downregulated: 1159
+  Recovery-associated: 11
+  Recovery genes: EGR1, JUN, STAT3, TLR4, MAP2, NRG1, NTRK2, SNAP25, SYT1, TUBB3, VEGFA

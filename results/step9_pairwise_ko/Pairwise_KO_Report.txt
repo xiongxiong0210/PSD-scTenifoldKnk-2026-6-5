@@ -1,0 +1,61 @@
+==========================================
+Pairwise Virtual KO Analysis Report
+==========================================
+
+Total pairs tested: 55 
+
+--- Interaction Type Distribution ---
+
+  Redundant Synergistic 
+         10          45 
+
+--- Top 10 Synergistic Pairs ---
+  Snhg11 + Meg3: Synergy=1.00 | Double DR=20 | Unique=20
+  Snhg11 + Nrg3: Synergy=1.00 | Double DR=13 | Unique=13
+  Snhg11 + Nrxn3: Synergy=1.00 | Double DR=13 | Unique=13
+  Snhg11 + Grin2a: Synergy=1.00 | Double DR=13 | Unique=13
+  Snhg11 + Csmd1: Synergy=1.00 | Double DR=17 | Unique=17
+  Snhg11 + Dlgap2: Synergy=1.00 | Double DR=13 | Unique=13
+  Snhg11 + Tenm2: Synergy=1.00 | Double DR=13 | Unique=13
+  Snhg11 + Rbfox1: Synergy=1.00 | Double DR=13 | Unique=13
+  Snhg11 + Erc2: Synergy=1.00 | Double DR=13 | Unique=13
+  Meg3 + Nrg3: Synergy=1.00 | Double DR=12 | Unique=12
+
+--- Key Synergistic Interactions ---
+
+  Snhg11 + Meg3 (Synergy=1.00):
+    Novel DR genes: Meg3, Syt1, Nrg3, Csmd1, Nrxn3, Grin2a, Fam155a, Erc2, Dlgap2, Nrg1, Opcml, Kcnh7, Tenm2, Kcnip4, Kctd16, Rbfox1, Ralyl, Frmpd4, Arpp21, Dpp10 
+
+  Snhg11 + Nrg3 (Synergy=1.00):
+    Novel DR genes: Nrg3, Csmd1, Meg3, Nrxn3, Syt1, Kcnh7, Rbfox1, Dlgap2, Opcml, Erc2, Grin2a, Tenm2, Ptprd 
+
+  Snhg11 + Nrxn3 (Synergy=1.00):
+    Novel DR genes: Nrxn3, Csmd1, Meg3, Nrg3, Syt1, Kcnh7, Rbfox1, Dlgap2, Opcml, Erc2, Grin2a, Tenm2, Ptprd 
+
+  Snhg11 + Grin2a (Synergy=1.00):
+    Novel DR genes: Grin2a, Csmd1, Meg3, Nrxn3, Nrg3, Syt1, Kcnh7, Rbfox1, Dlgap2, Opcml, Erc2, Tenm2, Ptprd 
+
+  Snhg11 + Csmd1 (Synergy=1.00):
+    Novel DR genes: Csmd1, Meg3, Nrxn3, Nrg3, Syt1, Kcnh7, Rbfox1, Dlgap2, Opcml, Erc2, Grin2a, Tenm2, Ptprd, Fam155a, Kcnip4, Ralyl, Nrg1 
+
+  Snhg11 + Dlgap2 (Synergy=1.00):
+    Novel DR genes: Dlgap2, Csmd1, Meg3, Nrxn3, Nrg3, Syt1, Kcnh7, Rbfox1, Opcml, Erc2, Grin2a, Tenm2, Ptprd 
+
+  Snhg11 + Tenm2 (Synergy=1.00):
+    Novel DR genes: Tenm2, Csmd1, Meg3, Nrxn3, Nrg3, Syt1, Kcnh7, Rbfox1, Dlgap2, Opcml, Erc2, Grin2a, Ptprd 
+
+  Snhg11 + Rbfox1 (Synergy=1.00):
+    Novel DR genes: Rbfox1, Csmd1, Meg3, Nrxn3, Nrg3, Syt1, Kcnh7, Dlgap2, Opcml, Erc2, Grin2a, Tenm2, Ptprd 
+
+  Snhg11 + Erc2 (Synergy=1.00):
+    Novel DR genes: Erc2, Csmd1, Meg3, Nrxn3, Nrg3, Syt1, Kcnh7, Rbfox1, Dlgap2, Opcml, Grin2a, Tenm2, Ptprd 
+
+  Meg3 + Nrg3 (Synergy=1.00):
+    Novel DR genes: Nrg3, Snhg11, Csmd1, Nrxn3, Syt1, Kcnh7, Rbfox1, Dlgap2, Opcml, Erc2, Grin2a, Tenm2 
+
+--- Key Redundant Pairs ---
+  Snhg11 + Syt1: Synergy=0.15 | Double DR=13 | Overlap=0
+  Meg3 + Syt1: Synergy=0.08 | Double DR=12 | Overlap=0
+  Nrg3 + Syt1: Synergy=0.08 | Double DR=12 | Overlap=0
+  Syt1 + Nrxn3: Synergy=0.08 | Double DR=13 | Overlap=0
+  Syt1 + Grin2a: Synergy=0.08 | Double DR=13 | Overlap=0
